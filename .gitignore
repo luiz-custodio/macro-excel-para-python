@@ -1,0 +1,7 @@
+saida/
+saida_macro/
+_gerador/comissoes_base.xlsx
+__pycache__/
+.pytest_cache/
+.venv/
+~$*
